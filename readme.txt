@@ -1,7 +1,7 @@
-=== JM Admin Role Lock | How you stop creating new administrator accounts ===
+=== JM Admin Role Lock ===
 Contributors: giuse
 Requires at least: 5.0
-Tested up to: 7.2
+Tested up to: 7.1
 Requires PHP: 7.2
 Stable tag: 1.1.0
 License: GPLv2 or later
